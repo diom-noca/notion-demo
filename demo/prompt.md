@@ -1,1 +1,1 @@
-Create a public page that shows a Notion page list. Prefill three fictional pages for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Notion account. No login.
+Create a public page that looks like a Notion database named Vendor intake. Show a table with columns Name, Status, and Owner. Prefill Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads the page record. Do not connect a live Notion account. No login.
